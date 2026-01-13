@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tasty Affairs | Menu</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <div class="logo">TASTY AFFAIRS</div>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li class="dropdown">
+                    <a href="menu.html" class="active">Menu ▾</a>
+                    <ul class="dropdown-content">
+                        <li><a href="#breakfast">Breakfast</a></li>
+                        <li><a href="#lunch">Lunch</a></li>
+                        <li><a href="#dinner">Dinner</a></li>
+                        <li><a href="#snacks">Snacks</a></li>
+                        <li><a href="#drinks">Drinks</a></li>
+                    </ul>
+                </li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="menu-container">
+        <h1>Our Menu</h1>
+        <p class="menu-notice">Reminder: Pre-order before 12:00 PM for same-day service.</p>
+
+        <h2 id="breakfast">Breakfast Specials</h2>
+        <div class="menu-grid">
+            <div class="menu-card">
+                <img src="New/Breakfast3.jpeg" alt="Classic Pancakes">
+                <div class="card-info">
+                    <h3>Classic Pancakes</h3>
+                    <p class="price">GH¢50.00</p>
+                    <button class="order-btn" onclick="orderFood('Classic Pancakes')">Order</button>
+                </div>
+            </div>
+            <div class="menu-card">
+                <img src="New/Breakfast4.jpg" alt="Avocado Toast">
+                <div class="card-info">
+                    <h3>Avocado Toast</h3>
+                    <p class="price">GH¢90.00</p>
+                    <button class="order-btn" onclick="orderFood('Avocado Toast')">Order</button>
+                </div>
+            </div>
+             <div class="menu-card">
+                <img src="New/Breakfast1.jpg" alt="Special Koko">
+                <div class="card-info">
+                    <h3>Special Koko</h3>
+                    <p class="price">GH¢15.00</p>
+                    <button class="order-btn" onclick="orderFood('Special Koko')">Order</button>
+                </div>
+            </div>
+            <div class="menu-card">
+                <img src="New/Breakfast2.jpg" alt="TomBrown">
+                <div class="card-info">
+                    <h3>TomBrown</h3>
+                    <p class="price">GH¢15.00</p>
+                    <button class="order-btn" onclick="orderFood('TomBrown')">Order</button>
+                </div>
+            </div>
+        </div>
+
+        <h2 id="lunch">Lunch Favorites</h2>
+        <div class="menu-grid">
+            <div class="menu-card">
+                <img src="New/Lunch6.jpg" alt="Prime Steak">
+                <div class="card-info">
+                    <h3>Prime Sirloin</h3>
+                    <p class="price">GH¢200.00</p>
+                    <button class="order-btn" onclick="orderFood('Prime Sirloin')">Order</button>
+                </div>
+            </div>
+            <div class="menu-card">
+                <img src="New/Lunch7.jpg" alt="Gourmet Burger">
+                <div class="card-info">
+                    <h3>Signature Burger</h3>
+                    <p class="price">GH¢35.00</p>
+                    <button class="order-btn" onclick="orderFood('Signature Burger')">Order</button>
+                </div>
+            </div>
+            <div class="menu-card">
+                <img src="New/Lunch4.jpg" alt="Special Fufu">
+                <div class="card-info">
+                    <h3>Special Fufu</h3>
+                    <p class="price">GH¢40.00</p>
+                    <button class="order-btn" onclick="orderFood('Special Fufu')">Order</button>
+                </div>
+        </div>
+            <div class="menu-card">
+                <img src="New/Lunch33.jpg" alt="Banku">
+                <div class="card-info">
+                    <h3>Banku</h3>
+                    <p class="price">GH¢40.00</p>
+                    <button class="order-btn" onclick="orderFood('Banku')">Order</button>
+                </div>
+        </div>
+            <div class="menu-card">
+                <img src="New/Lunch5.jpg" alt="Yam">
+                <div class="card-info">
+                    <h3>Yam</h3>
+                    <p class="price">GH¢30.00</p>
+                    <button class="order-btn" onclick="orderFood('Yam')">Order</button>
+                </div>
+        </div>
+            <div class="menu-card">
+                <img src="New/Lunch2.jpg" alt="Plantain">
+                <div class="card-info">
+                    <h3>Plantain</h3>
+                    <p class="price">GH¢30.00</p>
+                    <button class="order-btn" onclick="orderFood('Plantain')">Order</button>
+                </div>
+        </div>
+            <div class="menu-card">
+                <img src="New/Lunch1.jpg" alt="RiceBall">
+                <div class="card-info">
+                    <h3>RiceBall</h3>
+                    <p class="price">GH¢40.00</p>
+                    <button class="order-btn" onclick="orderFood('RiceBall')">Order</button>
+                </div>
+        </div>
+        </div>
+        <h2 id="snacks">Gourmet Snacks</h2>
+        <div class="menu-grid">
+            <div class="menu-card">
+                <img src="New/Fries.jpg" alt="Truffle Fries">
+                <div class="card-info">
+                    <h3>Truffle Fries</h3>
+                    <p class="price">GH¢25.00</p>
+                    <button class="order-btn" onclick="orderFood('Truffle Fries')">Order</button>
+                </div>
+            </div>
+            <div class="menu-card">
+                <img src="New/Calamari.jpg" alt="Crispy Calamari">
+                <div class="card-info">
+                    <h3>Crispy Calamari</h3>
+                    <p class="price">GH¢30.00</p>
+                    <button class="order-btn" onclick="orderFood('Crispy Calamari')">Order</button>
+                </div>
+            </div>
+             <div class="menu-card">
+                <img src="New/Pop.jpg" alt="PopCorn">
+                <div class="card-info">
+                    <h3>PopCorn</h3>
+                    <p class="price">GH¢20.00</p>
+                    <button class="order-btn" onclick="orderFood('PopCorn')">Order</button>
+                </div>
+            </div>
+             <div class="menu-card">
+                <img src="New/bruschetta.jpg" alt="Bruschetta">
+                <div class="card-info">
+                    <h3>Bruschetta</h3>
+                    <p class="price">GH¢20.00</p>
+                    <button class="order-btn" onclick="orderFood('Bruschetta')">Order</button>
+                </div>
+            </div>
+        </div>
+
+        <h2 id="drinks">Signature Drinks</h2>
+        <div class="menu-grid">
+            <div class="menu-card">
+                <img src="New/House.jpg" alt="House Mocktail">
+                <div class="card-info">
+                    <h3>House Mocktail</h3>
+                    <p class="price">GH¢55.00</p>
+                    <button class="order-btn" onclick="orderFood('House Mocktail')">Order</button>
+                </div>
+            </div>
+            <div class="menu-card">
+                <img src="New/Latte.jpg" alt="Specialty Latte">
+                <div class="card-info">
+                    <h3>Gold Leaf Latte</h3>
+                    <p class="price">GH¢35.00</p>
+                    <button class="order-btn" onclick="orderFood('Gold Leaf Latte')">Order</button>
+                </div>
+            </div>
+             <div class="menu-card">
+                <img src="New/Mojito.jpg" alt="Virgin Mojito">
+                <div class="card-info">
+                    <h3>Virgin Mojito</h3>
+                    <p class="price">GH¢60.00</p>
+                    <button class="order-btn" onclick="orderFood('Virgin Mojito')">Order</button>   
+                </div>
+            </div>
+             <div class="menu-card">
+                <img src="New/Tropical.jpg" alt="Tropical Smoothie">
+                <div class="card-info">
+                    <h3>Tropical Smoothie</h3>
+                    <p class="price">GH¢25.00</p>
+                    <button class="order-btn" onclick="orderFood('Tropical Smoothie')">Order</button>
+                </div>  
+            </div>
+        </div>
+        <div class="menu-grid">
+         <div class="menu-card">
+                <img src="New/sobolo.jpg" alt="Sobolo">
+                <div class="card-info">
+                    <h3>Sobolo</h3>
+                    <p class="price">GH¢20.00</p>
+                    <button class="order-btn" onclick="orderFood('Sobolo')">Order</button>   
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 TASTY AFFAIRS. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
